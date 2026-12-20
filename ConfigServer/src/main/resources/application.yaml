@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: ConfigServer
+  cloud:
+    config:
+      server:
+        git:
+          uri: https://github.com/nikhil-sai-mandava-26/zomato_food_order_configurations.git
+          username: ${GIT_USERNAME}
+          password: ${GIT_PASSWORD}
+          label: main
+          search-paths:
+            - zomato/Order_Service/{profile}
+server:
+  port: 9000
