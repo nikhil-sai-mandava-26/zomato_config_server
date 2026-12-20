@@ -10,6 +10,6 @@ spring:
           password: ${GIT_PASSWORD}
           label: main
           search-paths:
-            - zomato/order-service/{profile}
+            - zomato/order-service
 server:
   port: 9000
